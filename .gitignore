@@ -1,0 +1,9 @@
+node_modules
+dist
+client/dist
+server/exports/*.wav
+server/exports/tracks.json
+server/uploads/*
+!server/uploads/.gitkeep
+server/samples/arabian/*.wav
+!server/samples/arabian/.gitkeep

@@ -1,0 +1,33 @@
+{
+  "name": "longform-music-generator",
+  "version": "1.0.0",
+  "description": "Full-stack procedural longform music generator prototype with future AI music API boundaries.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "concurrently \"node server/index.js\" \"vite --config client/vite.config.js --host 0.0.0.0\"",
+    "server": "node server/index.js",
+    "client": "vite --config client/vite.config.js --host 0.0.0.0",
+    "build": "vite build --config client/vite.config.js",
+    "check": "node --check server/index.js && node --check server/generation/engine.js && node --check server/generation/adapters.js && node --check server/generation/remix.js && node --check server/audio/dataset.js && node --check server/scripts/scan-demo-dataset.js && node --check server/scripts/verify-dataset-match.js",
+    "scan:dataset": "node server/scripts/scan-demo-dataset.js",
+    "verify:dataset-match": "node server/scripts/verify-dataset-match.js"
+  },
+  "keywords": [
+    "music",
+    "procedural-audio",
+    "react",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^8.2.2",
+    "cors": "^2.8.5",
+    "express": "^4.18.3",
+    "multer": "^2.1.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "vite": "^5.1.6"
+  }
+}
